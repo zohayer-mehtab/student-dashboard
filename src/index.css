@@ -1,0 +1,412 @@
+/* =========================================
+   1. GLOBAL & BASE STYLES (Light Theme)
+   ========================================= */
+body {
+  margin: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.app-container {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.app-main {
+  padding: 24px;
+}
+
+.app-main__title {
+  margin-bottom: 24px;
+}
+
+.loading-state {
+  text-align: center;
+  margin-top: 50px;
+  color: #64748b;
+}
+
+.results-count {
+  margin-bottom: 24px;
+}
+
+/* =========================================
+   2. DASHBOARD HEADER
+   ========================================= */
+.dashboard-header {
+  background-color: #ffffff;
+  padding: 24px;
+  border-bottom: 1px solid #e2e8f0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashboard-header__title {
+  margin: 0;
+  color: #3b82f6;
+  font-size: 1.5rem;
+}
+
+.dashboard-header__tagline {
+  margin: 4px 0 0 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.dashboard-header__nav a {
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.dashboard-header__link--active {
+  margin-right: 16px;
+  color: #0f172a;
+  font-weight: 500;
+}
+
+.dashboard-header__link {
+  color: #64748b;
+}
+
+.dashboard-header__link:hover {
+  color: #3b82f6;
+}
+
+/* =========================================
+   3. STUDENT GRID & CARDS
+   ========================================= */
+.student-grid {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.student-card {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  width: 320px;
+  border: 1px solid #f1f5f9;
+  position: relative;
+  transition:
+    border-color 0.3s ease,
+    transform 0.2s ease;
+}
+
+.student-card--favorite {
+  border: 2px solid #3b82f6;
+}
+
+.student-card__header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.student-card__avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-right: 16px;
+  background-color: #e2e8f0;
+  object-fit: cover;
+}
+
+.student-card__name {
+  margin: 0 0 4px 0;
+  color: #0f172a;
+}
+
+.student-card__major {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.student-card__stats {
+  margin-bottom: 16px;
+}
+
+.student-card__section-title {
+  margin: 0 0 8px 0;
+  font-size: 0.9rem;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: #ef4444;
+  cursor: pointer;
+  margin-top: 16px;
+  font-size: 0.9rem;
+}
+
+/* =========================================
+   4. BADGES & TAGS
+   ========================================= */
+.stat-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  margin-right: 8px;
+  font-size: 0.9rem;
+}
+
+.stat-badge__label {
+  color: #64748b;
+  font-weight: 700;
+}
+
+.stat-badge__value {
+  color: #0f172a;
+  font-weight: 500;
+}
+
+.course-tag {
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin-right: 8px;
+  margin-top: 8px;
+  display: inline-block;
+  text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* =========================================
+   5. SEARCH & SORT CONTROLS
+   ========================================= */
+.search-container {
+  margin-bottom: 24px;
+  width: 100%;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background-color: #ffffff;
+  color: #0f172a;
+  font-size: 1rem;
+  outline: none;
+  box-sizing: border-box;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.search-input:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.sort-controls {
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+}
+
+.sort-controls__label {
+  margin-right: 16px;
+  font-weight: bold;
+}
+
+.sort-btn {
+  padding: 8px 16px;
+  margin-right: 8px;
+  border-radius: 20px;
+  border: 1px solid #3b82f6;
+  background-color: transparent;
+  color: #3b82f6;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.sort-btn:hover {
+  background-color: rgba(59, 130, 246, 0.05);
+}
+
+.sort-btn--active {
+  background-color: #3b82f6;
+  color: white;
+}
+
+/* =========================================
+   6. FORMS & BUTTONS
+   ========================================= */
+.registration-form {
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background-color: #f8fafc;
+  color: #0f172a;
+  box-sizing: border-box;
+}
+
+.form-error {
+  color: #ef4444;
+  font-size: 0.8rem;
+  margin-top: 4px;
+  display: block;
+}
+
+.success-msg {
+  color: #10b981;
+  margin-bottom: 16px;
+  font-weight: 500;
+}
+
+.btn-primary {
+  background-color: #3b82f6;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Favorite Button */
+.fav-btn {
+  width: 100%;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  background-color: #f8fafc;
+  color: #0f172a;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.fav-btn--active {
+  background-color: #fff1f2;
+  border-color: #fda4af;
+  color: #0f172a;
+}
+
+.fav-btn:hover {
+  filter: brightness(0.95);
+}
+
+/* =========================================
+   7. DARK MODE OVERRIDES (Traditional Style)
+   ========================================= */
+
+/* The wrapper class applied by ThemeContext */
+.app-container--dark {
+  background-color: #0f172a;
+  color: #f8fafc;
+  min-height: 100vh;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+/* Header Overrides */
+.app-container--dark .dashboard-header {
+  background-color: #1e293b;
+  border-bottom-color: #334155;
+}
+
+.app-container--dark .dashboard-header__link--active {
+  color: #f8fafc;
+}
+
+.app-container--dark .dashboard-header__link {
+  color: #94a3b8;
+}
+
+/* Card Overrides */
+.app-container--dark .student-card {
+  background-color: #1e293b;
+  border-color: #334155;
+}
+
+.app-container--dark .student-card__name {
+  color: #f8fafc;
+}
+
+.app-container--dark .student-card__major,
+.app-container--dark .student-card__section-title {
+  color: #94a3b8;
+}
+
+/* Badge Overrides */
+.app-container--dark .stat-badge {
+  background-color: #0f172a;
+  border-color: #334155;
+}
+
+.app-container--dark .stat-badge__label {
+  color: #94a3b8;
+}
+
+.app-container--dark .stat-badge__value {
+  color: #f8fafc;
+}
+
+/* Search & Form Overrides */
+.app-container--dark .registration-form {
+  background-color: #1e293b;
+  border-color: #334155;
+}
+
+.app-container--dark .search-input,
+.app-container--dark .form-input {
+  background-color: #0f172a;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+/* Favorite Button Overrides */
+.app-container--dark .fav-btn {
+  background-color: #0f172a;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+.app-container--dark .fav-btn--active {
+  background-color: #4c1d95; /* Deep purple/pink for dark mode active */
+  border-color: #7c3aed;
+  color: #f8fafc;
+}
+
+/* Loading State */
+.app-container--dark .loading-state {
+  color: #94a3b8;
+}
